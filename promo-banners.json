@@ -1,0 +1,44 @@
+{
+  "banners": [
+    {
+      "id": "goyo",
+      "title": "고요",
+      "enabled": true,
+      "locale": "ko",
+      "order": 1,
+      "packageName": "com.frimedatalab.goyo",
+      "targetUrl": "https://play.google.com/store/apps/details?id=com.frimedatalab.goyo",
+      "imageUrl": "https://k1798h.github.io/banners/banner_promo_goyo.png"
+    },
+    {
+      "id": "detoxlog",
+      "title": "디톡스로그",
+      "enabled": true,
+      "locale": "ko",
+      "order": 2,
+      "packageName": "com.frimedatalab.detoxlog",
+      "targetUrl": "https://play.google.com/store/apps/details?id=com.frimedatalab.detoxlog",
+      "imageUrl": "https://k1798h.github.io/banners/banner_promo_detoxlog.png"
+    },
+    {
+      "id": "pillog",
+      "title": "필로그",
+      "enabled": true,
+      "locale": "ko",
+      "order": 3,
+      "packageName": "com.pillog.app",
+      "targetUrl": "https://play.google.com/store/apps/details?id=com.pillog.app",
+      "imageUrl": "https://k1798h.github.io/banners/banner_promo_pillog.png"
+    },
+    {
+      "id": "jeonsemon",
+      "title": "전세몬",
+      "enabled": true,
+      "locale": "ko",
+      "order": 4,
+      "packageName": "",
+      "targetUrl": "https://www.jeonsemon.co.kr/",
+      "imageUrl": "https://k1798h.github.io/banners/banner_promo_jeonsemon.png"
+    }
+  ]
+}
